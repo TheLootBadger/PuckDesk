@@ -1,0 +1,438 @@
+{
+  "_info": "Puck Desk Konfiguration. teams: verfolgte Teams (match = Teil des Teamnamens in den Ligadaten). leagues: Tabellen und Meister. players: deutsche NHL-Spieler (NHL-ID). national: DEB-Kader (Vereine werden automatisch aus DEL-Kadern bzw. NHL ermittelt).",
+  "teams": [
+    {
+      "key": "cgy",
+      "name": "Calgary Flames",
+      "short": "Flames",
+      "group": "NHL",
+      "leagues": [
+        "nhl"
+      ],
+      "nhl": "CGY",
+      "match": "^Calgary",
+      "color": "#C8102E",
+      "site": "https://www.nhl.com/flames/",
+      "shop": "https://shop2.international.nhl.com/",
+      "shopLabel": "NHL Store (EU)",
+      "news": "\"Calgary Flames\"",
+      "lang": "en-US"
+    },
+    {
+      "key": "min",
+      "name": "Minnesota Wild",
+      "short": "Wild",
+      "group": "NHL",
+      "leagues": [
+        "nhl"
+      ],
+      "nhl": "MIN",
+      "match": "^Minnesota",
+      "color": "#154734",
+      "site": "https://www.nhl.com/wild/",
+      "shop": "https://shop2.international.nhl.com/",
+      "shopLabel": "NHL Store (EU)",
+      "news": "\"Minnesota Wild\"",
+      "lang": "en-US"
+    },
+    {
+      "key": "det",
+      "name": "Detroit Red Wings",
+      "short": "Red Wings",
+      "group": "NHL",
+      "leagues": [
+        "nhl"
+      ],
+      "nhl": "DET",
+      "match": "^Detroit",
+      "color": "#CE1126",
+      "site": "https://www.nhl.com/redwings/",
+      "shop": "https://shop2.international.nhl.com/",
+      "shopLabel": "NHL Store (EU)",
+      "news": "\"Detroit Red Wings\" Seider",
+      "lang": "de-DE"
+    },
+    {
+      "key": "wob",
+      "name": "Grizzlys Wolfsburg",
+      "short": "Wolfsburg",
+      "group": "Deutschland",
+      "leagues": [
+        "del",
+        "chl"
+      ],
+      "delSlug": "grizzlys-wolfsburg",
+      "match": "Wolfsburg",
+      "color": "#F18700",
+      "site": "https://www.grizzlys.de/",
+      "shop": "https://www.merchandising-onlineshop.com/grizzlys/",
+      "news": "\"Grizzlys Wolfsburg\"",
+      "lang": "de-DE"
+    },
+    {
+      "key": "bhv",
+      "name": "Pinguins Bremerhaven",
+      "short": "Bremerhaven",
+      "group": "Deutschland",
+      "leagues": [
+        "del",
+        "chl"
+      ],
+      "delSlug": "pinguins-bremerhaven",
+      "match": "Bremerhaven",
+      "color": "#C8102E",
+      "site": "https://www.fischtown-pinguins.de/",
+      "shop": "https://www.fischtown-pinguins-fanshop.de/",
+      "news": "\"Pinguins Bremerhaven\" OR \"Fischtown Pinguins\"",
+      "lang": "de-DE"
+    },
+    {
+      "key": "lhf",
+      "name": "Luleå Hockey",
+      "short": "Luleå",
+      "group": "Schweden",
+      "leagues": [
+        "shl",
+        "chl"
+      ],
+      "match": "Lule",
+      "color": "#D7141A",
+      "site": "https://www.luleahockey.se/",
+      "shop": "https://shop.luleahockey.se/",
+      "news": "\"Luleå Hockey\"",
+      "lang": "sv-SE"
+    },
+    {
+      "key": "modo",
+      "name": "MoDo Hockey",
+      "short": "MoDo",
+      "group": "Schweden",
+      "leagues": [
+        "ha"
+      ],
+      "match": "MoDo|Modo|MODO",
+      "color": "#C8102E",
+      "site": "https://www.modohockey.se/",
+      "shop": "https://www.modohockeyshop.se/",
+      "news": "\"MoDo Hockey\"",
+      "lang": "sv-SE"
+    },
+    {
+      "key": "kar",
+      "name": "Oulun Kärpät",
+      "short": "Kärpät",
+      "group": "Finnland",
+      "leagues": [
+        "liiga",
+        "chl"
+      ],
+      "match": "Kärpät|Karpat",
+      "color": "#E0B000",
+      "site": "https://www.karpat.fi/",
+      "shop": "https://kauppa.karpat.fi/",
+      "news": "Kärpät Liiga",
+      "lang": "fi-FI"
+    },
+    {
+      "key": "linz",
+      "name": "Steinbach Black Wings Linz",
+      "short": "Black Wings",
+      "group": "ICE Hockey League",
+      "leagues": [
+        "icehl",
+        "chl"
+      ],
+      "match": "Linz",
+      "color": "#3A4150",
+      "site": "https://www.blackwings.at/",
+      "shop": "https://blackwingsfanshop.com/",
+      "news": "\"Black Wings Linz\"",
+      "lang": "de-AT"
+    },
+    {
+      "key": "oll",
+      "name": "Olimpija Ljubljana",
+      "short": "Olimpija",
+      "group": "ICE Hockey League",
+      "leagues": [
+        "icehl",
+        "chl"
+      ],
+      "match": "Olimpija",
+      "color": "#00843D",
+      "site": "https://www.hkolimpija.si/",
+      "shop": "https://www.hkolimpija.si/trgovina/",
+      "news": "\"HK Olimpija\"",
+      "lang": "sl-SI"
+    },
+    {
+      "key": "nar",
+      "name": "Narvik IK",
+      "short": "Narvik",
+      "group": "Norwegen",
+      "leagues": [
+        "ehl"
+      ],
+      "match": "Narvik",
+      "color": "#2D6CDF",
+      "site": "https://www.narvikhockey.no/",
+      "news": "Narvik hockey EliteHockey",
+      "lang": "no-NO"
+    },
+    {
+      "key": "ger",
+      "name": "Deutschland",
+      "short": "DEB",
+      "group": "Nationalteam",
+      "leagues": [
+        "nat"
+      ],
+      "match": "^(Deutschland|Germany)$",
+      "color": "#DD0000",
+      "site": "https://www.deb-online.de/",
+      "shop": "https://www.deb-merch.de/",
+      "news": "Eishockey Nationalmannschaft DEB",
+      "lang": "de-DE"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "region": "Nordamerika",
+      "src": "nhl",
+      "champ": "Carolina Hurricanes",
+      "champYear": "2026"
+    },
+    {
+      "id": "del",
+      "name": "DEL",
+      "region": "Deutschland",
+      "src": "del",
+      "champ": "Eisbären Berlin",
+      "champYear": "2026"
+    },
+    {
+      "id": "shl",
+      "name": "SHL",
+      "region": "Schweden",
+      "src": "sportality",
+      "host": "https://www.shl.se",
+      "champ": "Skellefteå AIK",
+      "champYear": "2026"
+    },
+    {
+      "id": "ha",
+      "name": "HockeyAllsvenskan",
+      "region": "Schweden",
+      "src": "swehockey",
+      "sid": "20962",
+      "champ": "",
+      "note": "Aufsteiger 2026: IF Björklöven"
+    },
+    {
+      "id": "liiga",
+      "name": "Liiga",
+      "region": "Finnland",
+      "src": "liiga",
+      "season": "2027",
+      "champ": "Tappara",
+      "champYear": "2026"
+    },
+    {
+      "id": "icehl",
+      "name": "ICE Hockey League",
+      "region": "Österreich",
+      "src": "icehl",
+      "season": "2026",
+      "champ": "Graz99ers",
+      "champYear": "2026"
+    },
+    {
+      "id": "ehl",
+      "name": "EliteHockey Ligaen",
+      "region": "Norwegen",
+      "src": "sportality",
+      "host": "https://www.ehl.no",
+      "champ": "Storhamar",
+      "champYear": "2026"
+    },
+    {
+      "id": "chl",
+      "name": "Champions Hockey League",
+      "region": "Europa",
+      "src": "chl",
+      "standings": "standings-groups-21ec9dad81abe2e0240460d0-fc954f6d33272fdf4a8b95bb.json",
+      "champ": "Frölunda HC",
+      "champYear": "2026"
+    }
+  ],
+  "players": [
+    {
+      "nhl": 8477934,
+      "name": "Leon Draisaitl"
+    },
+    {
+      "nhl": 8481542,
+      "name": "Moritz Seider"
+    },
+    {
+      "nhl": 8482116,
+      "name": "Tim Stützle"
+    },
+    {
+      "nhl": 8482175,
+      "name": "JJ Peterka"
+    },
+    {
+      "nhl": 8482117,
+      "name": "Lukas Reichel"
+    },
+    {
+      "nhl": 8481477,
+      "name": "Nico Sturm"
+    },
+    {
+      "nhl": 8475831,
+      "name": "Philipp Grubauer"
+    },
+    {
+      "nhl": 8484442,
+      "name": "Arno Tiefensee"
+    },
+    {
+      "nhl": 8486205,
+      "name": "Phillip Sinn"
+    },
+    {
+      "nhl": 8482076,
+      "name": "Nico Daws",
+      "note": "in Deutschland geboren"
+    },
+    {
+      "nhl": 8484156,
+      "name": "Alex Ciernik",
+      "note": "in Deutschland geboren"
+    }
+  ],
+  "playerNews": {
+    "query": "Draisaitl OR Seider OR Stützle OR Peterka OR Reichel OR Grubauer OR Tiefensee NHL",
+    "lang": "de-DE"
+  },
+  "national": {
+    "s365": 6695,
+    "note": "Pool: Deutschland Cup 2026 (Bundestrainer André Rankel), WM 2026 und deutsche NHL-Spieler. Vereine automatisch.",
+    "coach": "André Rankel",
+    "games": [
+      {
+        "t": "2026-11-05T19:45:00+01:00",
+        "home": "Deutschland",
+        "away": "Österreich",
+        "hs": 3,
+        "as": 0,
+        "comp": "Deutschland Cup"
+      },
+      {
+        "t": "2026-11-07T18:30:00+01:00",
+        "home": "Deutschland",
+        "away": "Lettland",
+        "hs": 1,
+        "as": 3,
+        "comp": "Deutschland Cup"
+      },
+      {
+        "t": "2026-11-08T14:45:00+01:00",
+        "home": "Deutschland",
+        "away": "Slowakei",
+        "hs": 4,
+        "as": 3,
+        "comp": "Deutschland Cup"
+      }
+    ],
+    "pool": [
+      "Tobias Ancicka",
+      "Jonas Neffin",
+      "Jonas Stettmer",
+      "Leon Hüttl",
+      "Julius Karrer",
+      "Maximilian Kastner",
+      "Adrian Klein",
+      "Tommy Pasanen",
+      "Colin Ugbekile",
+      "Fabio Wagner",
+      "Mario Zimmermann",
+      "Alexander Blank",
+      "Dominik Bokk",
+      "Tim Brunnhuber",
+      "Max Calce",
+      "Samuel Dove-McFalls",
+      "Yasin Ehliz",
+      "Nikolaus Heigl",
+      "Thomas Heigl",
+      "Stefan Loibl",
+      "Veit Oswald",
+      "Tobias Rieder",
+      "Luis Schinko",
+      "Wojciech Stachowiak",
+      "Tim Wohlgemuth",
+      "Eric Mik",
+      "Kai Wissmann",
+      "Andreas Eder",
+      "Frederik Tiffels",
+      "Manuel Wiederer",
+      "Marcus Weber",
+      {
+        "name": "Leon Draisaitl",
+        "nhl": 8477934
+      },
+      {
+        "name": "Moritz Seider",
+        "nhl": 8481542
+      },
+      {
+        "name": "Tim Stützle",
+        "nhl": 8482116
+      },
+      {
+        "name": "JJ Peterka",
+        "nhl": 8482175
+      },
+      {
+        "name": "Lukas Reichel",
+        "nhl": 8482117
+      },
+      {
+        "name": "Nico Sturm",
+        "nhl": 8481477
+      },
+      {
+        "name": "Philipp Grubauer",
+        "nhl": 8475831
+      },
+      {
+        "name": "Arno Tiefensee",
+        "nhl": 8484442
+      },
+      {
+        "name": "Phillip Sinn",
+        "nhl": 8486205
+      }
+    ]
+  },
+  "delTeams": {
+    "augsburger-panther": "Augsburger Panther",
+    "eisbaeren-berlin": "Eisbären Berlin",
+    "pinguins-bremerhaven": "Pinguins Bremerhaven",
+    "loewen-frankfurt": "Löwen Frankfurt",
+    "erc-ingolstadt": "ERC Ingolstadt",
+    "iserlohn-roosters": "Iserlohn Roosters",
+    "koelner-haie": "Kölner Haie",
+    "krefeld-pinguine": "Krefeld Pinguine",
+    "adler-mannheim": "Adler Mannheim",
+    "ehc-red-bull-muenchen": "EHC Red Bull München",
+    "nuernberg-ice-tigers": "Nürnberg Ice Tigers",
+    "schwenninger-wild-wings": "Schwenninger Wild Wings",
+    "straubing-tigers": "Straubing Tigers",
+    "grizzlys-wolfsburg": "Grizzlys Wolfsburg"
+  }
+}
